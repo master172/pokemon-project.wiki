@@ -20,5 +20,5 @@ fully-fledged game the challenge began when I decided to stop waiting for Godot 
 15. player inventory screen
 16. saving and loading game data
 18. **Unfinished** Oak lab
-19. **Unfinished** Pokemon-center
+19. **Unfinished** Pokémon-center
 
