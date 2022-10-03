@@ -14,7 +14,7 @@ fully-fledged game the challenge began when I decided to stop waiting for Godot 
 9. **Unfinished** Pokémon battle-scene
 10. **Unfinished** Pokémon Moves
 11. **Unfinished** Move deletion system
-12. **Unfinished and buggy** Personal Computer system
+12. **Unfinished** Personal Computer system
 13. **Expandable** Pokémon items
 14. custom Dialog system
 15. player inventory screen
